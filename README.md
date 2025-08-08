@@ -17,35 +17,16 @@
 
 Turborepo is a high-performance build system for JavaScript and TypeScript codebases, written in Rust.
 
-## Getting Started
-
-Visit https://turborepo.com to get started with Turborepo.
-
 ## Contributing
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for more information.
 
-## Community
 
-The Turborepo community can be found on [GitHub Discussions](https://github.com/vercel/turborepo/discussions), where you can ask questions, voice ideas, and share your projects.
-
-To chat with other community members, you can join [Vercel Community's `#turborepo` tag](https://vercel.community/tag/turborepo).
-
-Our [Code of Conduct](https://github.com/vercel/turborepo/blob/main/CODE_OF_CONDUCT.md) applies to all Turborepo community channels.
 
 ## Who is using Turborepo?
 
 Turborepo is used by the world's leading companies. Check out the [Turborepo Showcase](https://turborepo.com/showcase) to learn more.
 
-## Updates
-
-Follow [@turborepo](https://x.com/turborepo) on X for project updates.
-
-## Authors
-
-**Turborepo**
-
-- Jared Palmer ([@jaredpalmer](https://x.com/jaredpalmer))
 
 ## Security
 
