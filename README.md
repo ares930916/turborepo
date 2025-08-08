@@ -19,8 +19,6 @@ Turborepo is a high-performance build system for JavaScript and TypeScript codeb
 
 ## Contributing
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md) for more information.
-
 
 
 ## Who is using Turborepo?
@@ -32,4 +30,3 @@ Turborepo is used by the world's leading companies. Check out the [Turborepo Sho
 
 If you believe you have found a security vulnerability in Turborepo, we encourage you to responsibly disclose this and not open a public issue. We will investigate all legitimate reports. Email `security@vercel.com` to disclose any security vulnerabilities.
 
-https://vercel.com/security
